@@ -5,7 +5,7 @@ Information about hacks in the AIO.
 **WARNING 2**: ASH Team is not responsible if you get banned while using dangerous hacks, so be wise.
 
 ## ***Safe (client side) hacks***
-Information about safe hacks in the AIO.
+***WARNING**: Some hacks in this section may crash your Wii U, but they *cannot* ban you if used online.
 
 ### Big Inkling
 This hack makes your inkling larger.
@@ -79,13 +79,12 @@ This hack will corrupt all textures in the game
 Ever used the Minecraft Plastic Texture pack? Yeah, this hack is similar to that in which it modifies every texture and makes it look "plastic".
 
 ### From the Start
-To be honest, I don't even know what this hack does.
+This hack will add a unusable/unclickable menu item to your pause screen. The text is in Japanese, so I have *no* idea what it says. Still cool to have tho.
 
 ### Bouncy Walk
 This hack edits your inkling's walking animation to make it bouncy.
 
 ## ***Dangerous hacks***
-Information about dangerous hacks
 
 ### WIP Flyhax
 This hack lets you fly to a certain point before dying.
