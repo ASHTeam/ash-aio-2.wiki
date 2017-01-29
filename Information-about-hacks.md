@@ -5,7 +5,7 @@ Information about hacks in the AIO.
 **WARNING 2**: ASH Team is not responsible if you get banned while using dangerous hacks, so be wise.
 
 ## ***Safe (client side) hacks***
-***WARNING**: Some hacks in this section may crash your Wii U, but they *cannot* ban you if used online.
+***WARNING: Some hacks in this section may crash your Wii U, but they _cannot_ ban you if used online.***
 
 ### Big Inkling
 This hack makes your inkling larger.
@@ -85,6 +85,7 @@ This hack will add a unusable/unclickable menu item to your pause screen. The te
 This hack edits your inkling's walking animation to make it bouncy.
 
 ## ***Dangerous hacks***
+***WARNING: Using these hacks online __will__ ban you, so be cautious. Also, ASH Team is __not__ responsible for bans caused by using these hacks.***
 
 ### WIP Flyhax
 This hack lets you fly to a certain point before dying.
