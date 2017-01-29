@@ -4,7 +4,7 @@ Information about hacks in the AIO.
 
 **WARNING 2**: ASH Team is not responsible if you get banned while using dangerous hacks, so be wise.
 
-## Safe (client side) hacks
+## ***Safe (client side) hacks***
 Information about safe hacks in the AIO.
 
 ### Big Inkling
@@ -84,7 +84,7 @@ To be honest, I don't even know what this hack does.
 ### Bouncy Walk
 This hack edits your inkling's walking animation to make it bouncy.
 
-## Dangerous hacks
+## ***Dangerous hacks***
 Information about dangerous hacks
 
 ### WIP Flyhax
