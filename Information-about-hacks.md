@@ -1,5 +1,9 @@
 Information about hacks in the AIO.
 
+**WARNING**: Some hacks may crash your Wii U, even if they are safe.
+
+**WARNING 2**: ASH Team is not responsible if you get banned while using dangerous hacks, so be wise.
+
 ## Safe (client side) hacks
 Information about safe hacks in the AIO.
 
