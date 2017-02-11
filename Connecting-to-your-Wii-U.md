@@ -60,7 +60,7 @@ This has some prerequisites, please check the top of this page for more informat
 - Now you can launch Splatoon
 - Enter your Wii U's IP into AshAIO and click Connect to connect to your Wii U!
 
-That's all there is to it! If you need help finding your Wii U's IP, [click here]() for a guide. If you need help connecting to the Wii U with AshAIO, [click here]() for a guide.
+That's all there is to it! If you need help finding your Wii U's IP, [click here](https://github.com/ASHTeam/ash-aio-2/wiki/Finding-your-Wii-U's-IP-address) for a guide.
 
 The guide for downloading Geckiine can be found at the top of this post.
 
