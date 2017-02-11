@@ -10,7 +10,7 @@ This guide covers how to run Geckiine/TCPGecko/CosmoCourtney's codehandler on yo
 - Homebrew Launcher - [download here](https://github.com/dimok789/homebrew_launcher/releases)
 - CafiineServer - [download here](https://github.com/Syroot/CafiineServer/releases)
 - Geckiine - [download here](http://466gaming.ga/geckiine)
-- [This guide]() (trust me you will thank me for giving you this)
+- [This guide](https://github.com/ASHTeam/ash-aio-2/wiki/How-to-get-Geckiine) (trust me you will thank me for giving you this)
 
 ### Additional requirements for connecting with CosmoCourtney's codehandler
 - A SD card formatted in FAT32
