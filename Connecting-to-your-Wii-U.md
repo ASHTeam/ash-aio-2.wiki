@@ -14,7 +14,7 @@ This guide covers how to run Geckiine/TCPGecko/CosmoCourtney's codehandler on yo
 
 ### Additional requirements for connecting with CosmoCourtney's codehandler
 - A SD card formatted in FAT32
-- The codehandler.bin file on your SD card, in the wiiu/apps/tcpgecko/ folder - [download it here]()
+- The codehandler.bin file on your SD card, in the wiiu/apps/tcpgecko/ folder - [download it here](https://github.com/BullyWiiPlaza/tcpgecko/blob/master/codehandler.bin)
 - *Optionally: Homebrew Launcher - [download it here](https://github.com/dimok789/homebrew_launcher/releases)*
 
 ## Steps for connecting with TCPGecko
