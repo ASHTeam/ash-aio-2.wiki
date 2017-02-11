@@ -3,6 +3,8 @@ Here is where you can find help for things like hacks and how to use ASH-AIO.
 
 Get started by clicking the dropdown on the right and choosing a topic.
 
-If you have reached this page by mistake, [click here](https://github.com/ASHTeam/ash-aio-2) to view the source code, [click here](https://github.com/ASHTeam/ash-aio-2/releases/latest) to download ASH AIO, and [click here](https://github.com/ASHTeam) to view the ASH Team's GitHub repository.
+We believe you are here for help on [getting AshAIO](https://github.com/ASHTeam/ash-aio-2/wiki/How-to-get-ASH-AIO) or [connecting to your Wii U with AshAIO](https://github.com/ASHTeam/ash-aio-2/wiki/Connecting-to-your-Wii-U)? Or maybe [finding your Wii U's IP address](https://github.com/ASHTeam/ash-aio-2/wiki/Finding-your-Wii-U's-IP-address)?
+
+If we were wrong, feel free to browse!
 
 Otherwise, feel free to browse the Wiki!
